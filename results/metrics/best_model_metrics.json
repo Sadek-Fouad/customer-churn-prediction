@@ -1,16 +1,16 @@
 {
-  "model": "Random Forest",
+  "model": "XGBoost",
   "best_params": {
-    "classifier__max_depth": 20,
-    "classifier__max_features": "sqrt",
-    "classifier__min_samples_leaf": 5
+    "classifier__learning_rate": 0.05,
+    "classifier__max_depth": 7,
+    "classifier__n_estimators": 400
   },
   "test_metrics": {
-    "Accuracy": 0.6269,
-    "Precision": 0.6199334247111807,
-    "Recall": 0.6388216303470541,
-    "F1": 0.6292358143694723,
-    "ROC-AUC": 0.6759485354545857
+    "Accuracy": 0.63775,
+    "Precision": 0.6322260783341597,
+    "Recall": 0.6432606941081518,
+    "F1": 0.6376956543481522,
+    "ROC-AUC": 0.694488346177528
   },
   "input_columns": [
     "rev_Mean",
